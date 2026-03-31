@@ -3,7 +3,9 @@
     "allow": [
       "WebSearch",
       "Bash(python3 -c \"import docusign_esign; print\\(''''docusign_esign available''''\\)\")",
-      "Bash(pip3 install:*)"
+      "Bash(pip3 install:*)",
+      "WebFetch(domain:developers.docusign.com)",
+      "Bash(python3:*)"
     ]
   }
 }
